@@ -1,1 +1,2 @@
-import MuseumHome from './museum-home';export default function Home(){return <MuseumHome/>}
+import HomeExperience from './home-experience';
+export default function Home(){return <HomeExperience/>}
